@@ -1,0 +1,123 @@
+{
+  "version": "4",
+  "status": "offline_tests_passed_live_homologation_pending",
+  "original_zip_sha256": "0111c299d22606d761b13d5e9011395c258e6d13a8ec70493c5070bea2c2ee92",
+  "python_version": "3.13.5",
+  "python_production_modules": 11,
+  "production_functions_v3": 158,
+  "production_functions_v4": 185,
+  "function_ast_states": {
+    "preservada_AST": 111,
+    "alterada_AST": 47,
+    "nova": 27
+  },
+  "production_lines_v4": 11424,
+  "critical_ast_regressions_passed": 12,
+  "compileall": "passed",
+  "pytest_offline": ".........................................                                [100%]\n41 passed in 3.37s",
+  "live_pipeline": "not executed: dependencies arch/yfinance/streamlit missing; source probes failed DNS",
+  "market_data_included": false,
+  "manifest_self_excluded": true,
+  "files": {
+    ".gitignore": {
+      "sha256": "9d6295deffaac49cad30e4cbb45ed27684cd575200a9adf6618069c57c51d5b3",
+      "bytes": 114
+    },
+    ".streamlit/config.toml": {
+      "sha256": "00624393a17bd8607a864bc8630ae3b5a298de3773249ac73d6cef05d3daabeb",
+      "bytes": 84
+    },
+    "README.md": {
+      "sha256": "1e2985e58e7e21f6a3a63a83b221adac77a240a100fa3970673d2249c48f7616",
+      "bytes": 5880
+    },
+    "app.py": {
+      "sha256": "1b895f165aa360dd8a4eaebf4c507e9e7d6394c7f8265021dc2b854c2e20a91c",
+      "bytes": 57735
+    },
+    "backtest_core.py": {
+      "sha256": "5e34b3c3c79b92188fb6ae6b61125b391006e6e0c16199f47fe5acef9e3ceabe",
+      "bytes": 8482
+    },
+    "cache_manager.py": {
+      "sha256": "fbdfb8c3a41c44267beec35ac0a4f65048e5973cb8a224bcfb81e82699bfb0fb",
+      "bytes": 4773
+    },
+    "confluence_core.py": {
+      "sha256": "953d5812b9328618dbdccdc9f2d574312847c8a60dd87e35d71230c611453b0f",
+      "bytes": 27427
+    },
+    "docs/AUDITORIA_ORIGINAL_V3.md": {
+      "sha256": "56f714108e898cb53c0390614aa48927caeac7bd0b0359db87be752d11757afc",
+      "bytes": 28547
+    },
+    "docs/AUDITORIA_V3_HISTORICA_NAO_VIGENTE.json": {
+      "sha256": "aa83a7c777d6b655e38c864d05c64752239a183f545b2902f8e9f287350b20be",
+      "bytes": 1899
+    },
+    "docs/AUDITORIA_V4.md": {
+      "sha256": "bae1489f4d2a7d08be9d0a90c9900d7a660c729a78b61cf4824884d28aa7895d",
+      "bytes": 11675
+    },
+    "docs/HOMOLOGACAO_LOCAL.txt": {
+      "sha256": "b9f19fed74b6c1d410493ee014110d2ec50c2204476284ce22d2001e7a90603a",
+      "bytes": 27
+    },
+    "docs/REGRESSAO_AST.txt": {
+      "sha256": "6e32cb699be3dbaa081b99a23df9374768edbb2e092c240128dc0e951b65fe4e",
+      "bytes": 1475
+    },
+    "docs/TESTES_OFFLINE.txt": {
+      "sha256": "e30d3e4dadb61939f9ffb73b7ff676cdc1536957d4b1e50ecf6fc634c81cf068",
+      "bytes": 99
+    },
+    "docs/V3_para_V4.diff": {
+      "sha256": "c22c9ae404c07c2296486831273b2436003ebff87418008a91958f751bedd944",
+      "bytes": 106100
+    },
+    "docs/inventario_funcoes.csv": {
+      "sha256": "5d125a7fb43fd36c43a7c805df017c6df91488c7609994077f9d29e11c4cfe16",
+      "bytes": 33962
+    },
+    "garch_core.py": {
+      "sha256": "3777689a1eaa71bbbe29b312e31db6324dbca9fa75b166e8d12c9db0bc759166",
+      "bytes": 21135
+    },
+    "gex_core.py": {
+      "sha256": "39639412b04e1905d2789dcbe9972a076dd83814f9521912a1b5a8ccb03aacb0",
+      "bytes": 187929
+    },
+    "market_data.py": {
+      "sha256": "efe2841d7441ddde94fde1665c5c7dfe203264beac5c8b9602071987de8b191d",
+      "bytes": 1676
+    },
+    "panel_worker.py": {
+      "sha256": "340786135053955ca58e8c2cec1c2fdc22a79f2deff4007e0c9b833f8a3de1c0",
+      "bytes": 19918
+    },
+    "requirements-dev.txt": {
+      "sha256": "6fea9a55fad5b17619878230eca5c350a1f67e1721db7f12c0d3201f55500d50",
+      "bytes": 81
+    },
+    "requirements.txt": {
+      "sha256": "c1bebf3c2bc4480fc741a9404550a58f998459e26d949afbd46e00a891ef2921",
+      "bytes": 245
+    },
+    "tests/test_core.py": {
+      "sha256": "6cb0547dc1eb5e10801121553ebee290916d5289297b70548c5e5032e1a610f9",
+      "bytes": 13057
+    },
+    "universe_core.py": {
+      "sha256": "4f70a26ab9b90286a3cdc448c45624fbc56e63d99b01b618a7f4b26077fefd60",
+      "bytes": 479
+    },
+    "validate_live.py": {
+      "sha256": "21d38d69f5c826b578ae1fe2c2db037319bd85fe087f755e23f7b9b99d22de82",
+      "bytes": 2307
+    },
+    "validation_core.py": {
+      "sha256": "360bca486041770ed2e3497d20c4d0d2c554dbaefbbbdc18de7805c8a90ba8ec",
+      "bytes": 4245
+    }
+  }
+}

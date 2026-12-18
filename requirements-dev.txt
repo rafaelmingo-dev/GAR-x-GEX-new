@@ -1,0 +1,4 @@
+-r requirements.txt
+pytest>=8,<10
+matplotlib>=3.8,<4
+mplfinance>=0.12.10b0,<0.13
